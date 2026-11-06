@@ -1,0 +1,9 @@
+# Example keystore configuration for release signing
+# Copy this file to 'android/key.properties' and fill in your actual credentials.
+# DO NOT commit your actual key.properties to public git repositories.
+
+storePassword=my_secure_store_password
+keyPassword=my_secure_key_password
+keyAlias=upload
+storeFile=upload-keystore.jks
+
